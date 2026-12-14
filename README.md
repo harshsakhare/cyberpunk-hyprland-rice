@@ -2,7 +2,15 @@
 
 A neon purple (`#9e38e8`) and electric cyan (`#00e5ff`) Arch Linux + **Hyprland 0.57** (`hyprland.lua`) desktop rice powered by **Quickshell**, **Alacritty**, **Cava**, **Rofi**, and **awww**.
 
-![Cyberpunk Desktop Preview](assets/desktop.png)
+![Cyberpunk Desktop](assets/2026-12-14-111416_hyprshot.png)
+
+![Cyberpunk Desktop](assets/2026-12-14-111842_hyprshot.png)
+
+![Cyberpunk Desktop](assets/2026-12-14-111936_hyprshot.png)
+
+![Cyberpunk Desktop](assets/2026-12-14-111953_hyprshot.png)
+
+![Cyberpunk Desktop](assets/2026-12-14-112009_hyprshot.png)
 
 ## Features
 - **Quickshell Top Bar & HUD:** Flush `#0f081b` bar with Kanji workspaces (`一`–`十`), live Cava audio spectrum visualizer, MPRIS/Spotify track info + playback controls, volume slider, seamless notched dropdowns (Calendar, Media Controls, Notifications, Device Settings), and a centered Power Menu.
