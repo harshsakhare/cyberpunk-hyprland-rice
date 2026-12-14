@@ -1,0 +1,84 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 26,
+  "margin-top": 0,
+  "margin-left": 0,
+  "margin-right": 0,
+  "spacing": 6,
+
+  "modules-left": ["custom/launcher", "hyprland/workspaces", "mpris", "custom/cava"],
+  "modules-center": ["clock"],
+  "modules-right": ["custom/theme", "pulseaudio", "network", "battery", "custom/power"],
+
+  "custom/launcher": {
+    "format": "❄",
+    "tooltip": false,
+    "on-click": "rofi -show drun"
+  },
+
+  "hyprland/workspaces": {
+    "format": "{id}",
+    "on-click": "activate",
+    "persistent-workspaces": {
+      "*": 5
+    }
+  },
+
+  "mpris": {
+    "format": "{player_icon} {title} - {artist}",
+    "format-paused": "{status_icon} <i>{title}</i>",
+    "max-length": 26,
+    "player-icons": {
+      "default": "",
+      "spotify": "",
+      "firefox": ""
+    },
+    "status-icons": {
+      "paused": ""
+    }
+  },
+
+  "custom/cava": {
+    "exec": "~/.config/waybar/scripts/cava-waybar.sh",
+    "format": "{}",
+    "tooltip": false,
+    "restart-interval": 5
+  },
+
+  "clock": {
+    "format": "󰥔 {:%I:%M %p • %a %d %b}",
+    "tooltip-format": "<tt>{calendar}</tt>"
+  },
+
+  "custom/theme": {
+    "format": "󰏘 Theme",
+    "tooltip-format": "Switch desktop theme & wallpaper",
+    "on-click": "~/.config/hypr/scripts/theme-shifter.sh"
+  },
+
+  "pulseaudio": {
+    "format": "{icon} {volume}%",
+    "format-muted": "󰖁 Muted",
+    "format-icons": { "default": ["󰕿", "󰖀", "󰕾"] },
+    "on-click": "pavucontrol"
+  },
+
+  "network": {
+    "format-wifi": "󰤨 {essid} ({signalStrength}%)",
+    "format-ethernet": "󰈀 Wired",
+    "format-disconnected": "󰤭 Offline"
+  },
+
+  "battery": {
+    "format": "{icon} {capacity}%",
+    "format-charging": "󰂄 {capacity}%",
+    "format-icons": ["󰁺", "󰁼", "󰁾", "󰂀", "󰁹"]
+  },
+
+  "custom/power": {
+    "format": "⏻",
+    "tooltip": false,
+    "on-click": "systemctl suspend"
+  }
+}

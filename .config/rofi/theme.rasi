@@ -1,0 +1,65 @@
+@import "~/.config/rofi/colors.rasi"
+
+* {
+    font: "JetBrainsMono Nerd Font 12";
+    background-color: transparent;
+    text-color: @text;
+}
+
+window {
+    width: 480px;
+    background-color: @bg;
+    border: 1px;
+    border-color: @border;
+    border-radius: 0px;
+    padding: 16px;
+}
+
+mainbox {
+    spacing: 12px;
+}
+
+inputbar {
+    background-color: @surface;
+    border: 1px;
+    border-color: @border;
+    border-radius: 0px;
+    padding: 10px 14px;
+    spacing: 10px;
+    children: [ prompt, entry ];
+}
+
+prompt {
+    text-color: @accent2;
+}
+
+entry {
+    placeholder: "Search...";
+    placeholder-color: @subtext;
+}
+
+listview {
+    lines: 7;
+    spacing: 6px;
+    scrollbar: false;
+}
+
+element {
+    padding: 8px 12px;
+    border-radius: 0px;
+}
+
+element selected.normal {
+    background-color: @accent;
+    text-color: @selected-text;
+}
+
+element-text {
+    background-color: transparent;
+    text-color: inherit;
+}
+
+element-icon {
+    size: 20px;
+    margin: 0 8px 0 0;
+}

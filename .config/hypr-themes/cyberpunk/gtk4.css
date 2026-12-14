@@ -1,0 +1,24 @@
+@define-color accent_color #00e5ff;
+@define-color accent_bg_color #00e5ff;
+@define-color accent_fg_color #0f081b;
+@define-color window_bg_color #0f081b;
+@define-color window_fg_color #ece6ff;
+@define-color view_bg_color #0b0614;
+@define-color view_fg_color #ece6ff;
+@define-color headerbar_bg_color #160d26;
+@define-color headerbar_fg_color #ece6ff;
+@define-color sidebar_bg_color #10091c;
+@define-color sidebar_fg_color #ece6ff;
+window {
+  --accent-color: #00e5ff;
+  --accent-bg-color: #00e5ff;
+  --accent-fg-color: #0f081b;
+  --window-bg-color: #0f081b;
+  --window-fg-color: #ece6ff;
+  --view-bg-color: #0b0614;
+  --view-fg-color: #ece6ff;
+  --headerbar-bg-color: #160d26;
+  --headerbar-fg-color: #ece6ff;
+  --sidebar-bg-color: #10091c;
+  --sidebar-fg-color: #ece6ff;
+}

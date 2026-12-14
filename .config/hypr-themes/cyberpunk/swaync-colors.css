@@ -1,0 +1,8 @@
+@define-color cc-bg rgba(16, 9, 28, 0.96);
+@define-color noti-bg rgba(22, 13, 38, 0.96);
+@define-color noti-bg-hover rgba(17, 37, 54, 0.98);
+@define-color noti-border #9e38e8;
+@define-color text-color #ece6ff;
+@define-color text-muted #7f7299;
+@define-color accent #00e5ff;
+@define-color accent-alt #9e38e8;

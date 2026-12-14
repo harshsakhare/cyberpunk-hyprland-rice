@@ -1,0 +1,12 @@
+:root {
+  --glass-bg: rgba(15, 8, 27, 0.58);
+  --glass-surface: rgba(22, 13, 38, 0.66);
+  --glass-hover: rgba(17, 37, 54, 0.78);
+  --glass-popup: rgba(16, 9, 28, 0.90);
+  --glass-edge: rgba(158, 56, 232, 0.45);
+  --glass-highlight: rgba(0, 229, 255, 0.22);
+  --theme-accent: #00e5ff;
+  --theme-accent-alt: #9e38e8;
+  --theme-text: #ece6ff;
+  --theme-muted: #7f7299;
+}

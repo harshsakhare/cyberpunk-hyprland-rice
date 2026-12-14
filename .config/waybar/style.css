@@ -1,0 +1,115 @@
+@import "colors.css";
+
+* {
+  font-family: "JetBrainsMono Nerd Font", sans-serif;
+  font-size: 11.5px;
+  font-weight: 600;
+  border: none;
+  min-height: 0;
+}
+
+window#waybar {
+  background: alpha(@bg, 0.84);
+  border: none;
+  border-bottom: 1px solid @border;
+  border-radius: 0px;
+  color: @text;
+}
+
+#custom-launcher {
+  color: @accent2;
+  font-size: 14px;
+  padding: 0 8px 0 10px;
+}
+
+#workspaces {
+  background: alpha(@surface, 0.9);
+  border-radius: 999px;
+  margin: 3px 0;
+  padding: 0 3px;
+}
+
+#workspaces button {
+  color: @subtext;
+  padding: 0 7px;
+  margin: 2px 1px;
+  border-radius: 999px;
+  transition: all 0.2s ease;
+}
+
+#workspaces button.active {
+  background: @accent;
+  color: @text;
+  padding: 0 13px;
+}
+
+#workspaces button:hover {
+  background: alpha(@accent2, 0.25);
+  color: @accent2;
+}
+
+#mpris,
+#custom-cava,
+#clock,
+#custom-theme,
+#pulseaudio,
+#network,
+#battery,
+#custom-power {
+  background: alpha(@surface, 0.9);
+  color: @text;
+  padding: 0 9px;
+  margin: 3px 0;
+  border-radius: 999px;
+}
+
+#mpris {
+  border: 1px solid alpha(@accent, 0.45);
+}
+
+#mpris.paused {
+  color: @subtext;
+  border-color: transparent;
+}
+
+#custom-cava {
+  color: @accent2;
+  font-size: 11px;
+  letter-spacing: 1px;
+  padding: 0 8px;
+}
+
+#clock {
+  color: @accent2;
+  padding: 0 12px;
+  border: 1px solid alpha(@accent2, 0.35);
+}
+
+#custom-theme {
+  background: alpha(@accent, 0.22);
+  color: @accent2;
+  border: 1px solid @accent;
+}
+
+#custom-theme:hover {
+  background: @accent;
+  color: @text;
+}
+
+#custom-power {
+  color: @accent;
+  padding: 0 10px;
+  margin-right: 4px;
+}
+
+#custom-notification {
+  border-radius: 999px;
+  padding: 0 10px;
+  margin-left: 4px;
+}
+
+#custom-notification {
+  border-radius: 999px;
+  padding: 0 10px;
+  margin-left: 4px;
+}

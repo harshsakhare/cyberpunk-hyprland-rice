@@ -1,0 +1,27 @@
+[window]
+opacity = 0.88
+padding = { x = 12, y = 10 }
+decorations = "None"
+
+[font]
+size = 11.0
+normal = { family = "Azeret Mono", style = "Regular" }
+bold = { family = "Azeret Mono", style = "Bold" }
+
+[colors.primary]
+background = "#090f1a"
+foreground = "#ece6ff"
+
+[colors.cursor]
+text = "#090f1a"
+cursor = "#00e5ff"
+
+[colors.normal]
+black   = "#10091c"
+red     = "#e83a6f"
+green   = "#3ef5a3"
+yellow  = "#f9d649"
+blue    = "#5ca4c4"
+magenta = "#9e38e8"
+cyan    = "#00e5ff"
+white   = "#ece6ff"
